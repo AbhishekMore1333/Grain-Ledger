@@ -1,0 +1,10 @@
+grain_inventory_system/
+├── backend_api/                  # Runs on the main server machine
+│   ├── app.py                    # Flask server, returns only JSON (login, roles, billing, stock, analytics, logs),  MySQL connection pool
+│
+├── frontend_ui/                  # Runs on the cashier and owner PCs
+│   ├── main.py                   # Streamlit entry point: login and role-based menu, owner and cashier work
+│
+├── grain_inventery.sql           # Complete database schema and starter data
+├── requirements.txt              # Flask, mysql-connector-python, python-dotenv, waitress,
+└── README.md                     # Setup steps
