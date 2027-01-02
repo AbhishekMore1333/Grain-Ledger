@@ -64,7 +64,7 @@ def get_conn():
 
 
 def run(sql, params=(), who=None):
-    """Run one SQL query. SELECT returns a list of dicts, other queries return the new id.
+    """Run a SQL query. SELECT returns a list of dicts, other queries return the new id.
 
     `who` = the logged-in username. For changes we tell MySQL who is acting (@app_user), and the
     triggers in schema.sql use it to write the audit_log row."""
